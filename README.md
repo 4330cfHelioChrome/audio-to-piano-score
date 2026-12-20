@@ -9,6 +9,7 @@ Nothing is uploaded; all processing runs client-side.
 3. **Quantize** (`src/quantize.js`): notes snap to a 16th/8th grid at the chosen BPM, split into treble/bass at a chosen pitch, cut at barlines, tied when needed.
 4. **Render** (`src/score.js`): [VexFlow](https://github.com/0xfe/vexflow) SVG, 4/4, C major (sharps only).
 5. **Export**: MIDI download (`src/midi.js`), Print / PDF.
+6. Favicon: `public/favicon.svg`.
 
 ## Usage
 Pick a file → Transcribe. Changing BPM, grid, sensitivity or split re-renders instantly without re-running the model. Set BPM manually to match the piece (no automatic tempo detection).
