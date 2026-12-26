@@ -10,6 +10,7 @@ Nothing is uploaded; all processing runs client-side.
 4. **Render** (`src/score.js`): [VexFlow](https://github.com/0xfe/vexflow) SVG, 4/4, C major (sharps only).
 5. **Export**: MIDI download (`src/midi.js`), Print / PDF.
 6. Favicon: `public/favicon.svg`.
+7. UI: Dark theme shared with [Starblast Ship Studio](https://github.com/4330cfHelioChrome/starblast-ship-studio): square panels, thin borders, IBM Plex Sans (served from `src/fonts/`, SIL OFL). The score stays black on white.
 
 ## Usage
 Pick a file → Transcribe. Changing BPM, grid, sensitivity or split re-renders instantly without re-running the model. Set BPM manually to match the piece (no automatic tempo detection).
